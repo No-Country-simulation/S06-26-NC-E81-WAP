@@ -119,4 +119,3 @@ El sistema busca ofrecer un ecosistema integrado de orientación personal que ac
 - **Experiencias** — Testimonios y eventos con referentes reales que inspiraron.
 - **Mentorías** — Conexión humanizada con mentores del mercado.
 - **Salud mental** — Check-in diario con IA y derivación a soporte profesional en crisis.
-
